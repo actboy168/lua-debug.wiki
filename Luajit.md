@@ -1,6 +1,6 @@
 # luajit调试器性能问题
 
-* 使用HOOKCOUNT会强制进入解释模式.所以如果要在生产环境使用,请关闭autoupdate,从C或者lua手动调用update;
+* 使用HOOKCOUNT会导致某些情况下jit失效,强制进入解释模式.所以如果要在生产环境使用,请关闭autoupdate,从C或者lua手动调用update;
 # luajit和lua的不同
 
 * HOOKCALL会在调用c函数之前进入,但是退出C函数的时候不会触发HOOKRET,而是HOOKLINE事件
